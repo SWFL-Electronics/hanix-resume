@@ -39,6 +39,7 @@
         nativeBuildInputs = [ pkgs.python3 ];
       } ''
         test -s ${./site}/index.html
+        test -s ${./site}/favicon.svg
         test -s ${./site}/Jacob-Moss-Resume.html
         python3 -m py_compile ${./server.py}
         test -x ${package}/bin/resume
