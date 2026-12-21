@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jacob Moss Resume</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1f2933;
+      --muted: #5d6978;
+      --line: #d8dee6;
+      --accent: #1f5f8b;
+      --paper: #ffffff;
+      --bg: #f3f6f8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 10px;
+      line-height: 1.09;
+    }
+
+    main {
+      width: min(8.5in, 100%);
+      min-height: 11in;
+      margin: 0 auto;
+      background: var(--paper);
+      padding: 0.16in 0.26in;
+    }
+
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 4px;
+      margin-bottom: 5px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 20px;
+      line-height: 1.05;
+      letter-spacing: 0;
+      color: #111827;
+    }
+
+    .headline {
+      margin-top: 3px;
+      color: var(--accent);
+      font-size: 11.4px;
+      font-weight: 700;
+    }
+
+    .contact {
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 10.2px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 9.8px;
+    }
+
+    .links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .links svg {
+      width: 10px;
+      height: 10px;
+      flex: 0 0 auto;
+    }
+
+    h2 {
+      margin: 4px 0 1px;
+      padding-bottom: 2px;
+      border-bottom: 1px solid var(--line);
+      color: var(--accent);
+      font-size: 9.8px;
+      line-height: 1.15;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    h3 {
+      margin: 3px 0 0;
+      font-size: 10.8px;
+      color: #111827;
+    }
+
+    p {
+      margin: 0 0 1px;
+    }
+
+    ul {
+      margin: 1px 0 0 13px;
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 0.5px;
+    }
+
+    .role-meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      color: var(--muted);
+      font-size: 9.5px;
+      font-weight: 700;
+      margin-bottom: 1px;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      column-gap: 10px;
+      row-gap: 1px;
+    }
+
+    @page {
+      size: letter;
+      margin: 0;
+    }
+
+    .skill-row {
+      margin: 0;
+    }
+
+    .skill-row strong {
+      color: #111827;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+
+      main {
+        width: 100%;
+        min-height: auto;
+        margin: 0;
+        padding: 0.16in 0.26in;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Jacob Moss</h1>
+      <div class="headline">Linux Systems Engineer | DevOps | SRE | Cloud Infrastructure</div>
+      <div class="contact">admin@jacobmoss.net | 941-977-9118</div>
+      <div class="links">
+        <a href="https://github.com/MossTeK">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="#1f5f8b" d="M8 .2a8 8 0 0 0-2.5 15.6c.4.1.5-.2.5-.4v-1.4c-2.2.5-2.7-1-2.7-1-.4-.9-.9-1.1-.9-1.1-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.2 1.9.9 2.3.7.1-.5.3-.9.5-1.1-1.8-.2-3.6-.9-3.6-3.9 0-.9.3-1.6.8-2.2-.1-.2-.4-1 .1-2.1 0 0 .7-.2 2.2.8.6-.2 1.3-.3 2-.3s1.4.1 2 .3c1.5-1 2.2-.8 2.2-.8.4 1.1.2 1.9.1 2.1.5.6.8 1.3.8 2.2 0 3-1.8 3.7-3.6 3.9.3.3.6.8.6 1.6v2.4c0 .2.1.5.6.4A8 8 0 0 0 8 .2Z"/></svg>
+          GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/jacobbmoss/">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="#1f5f8b" d="M2.3 5.3h2.5v8H2.3v-8ZM3.6 1.3a1.4 1.4 0 1 1 0 2.8 1.4 1.4 0 0 1 0-2.8Zm3.1 4h2.4v1.1h.1c.3-.6 1.1-1.3 2.3-1.3 2.5 0 3 1.6 3 3.8v4.4H12V9.4c0-.9 0-2.1-1.3-2.1s-1.5 1-1.5 2v4H6.7v-8Z"/></svg>
+          LinkedIn
+        </a>
+        <a href="https://resume.jacobmoss.net/">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><g fill="none" stroke="#1f5f8b" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"><circle cx="8" cy="8" r="6"/><path d="M2 8h12M3.5 5.1h9M3.5 10.9h9M8 2c1.6 1.6 2.5 3.6 2.5 6S9.6 12.4 8 14M8 2C6.4 3.6 5.5 5.6 5.5 8s.9 4.4 2.5 6"/></g></svg>
+          resume.jacobmoss.net
+        </a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>Linux systems engineer with hands-on experience supporting, automating, and troubleshooting Linux-based infrastructure, SaaS platforms, VoIP systems, virtualization, containers, and cloud environments. Comfortable working across operating systems, networking, observability, infrastructure as code, GitOps workflows, and production support. Seeking DevOps, SRE, Linux Systems Engineering, or Cloud Engineering roles where deep troubleshooting, automation, reliability, and infrastructure ownership matter.</p>
+    </section>
+
+    <section>
+      <h2>Core Skills</h2>
+      <div class="skills">
+        <p class="skill-row"><strong>Linux:</strong> RHEL, Rocky Linux, CentOS, SUSE, Ubuntu, Debian, NixOS, Fedora, Arch Linux, SSH</p>
+        <p class="skill-row"><strong>DevOps:</strong> Terraform, Ansible, Git, GitHub, GitOps, Nix, Bash, Python, PowerShell, Jira, Agile</p>
+        <p class="skill-row"><strong>Containers:</strong> Kubernetes, Helm, Docker, Podman, Docker Compose, Argo CD, Flux</p>
+        <p class="skill-row"><strong>Cloud & Virtualization:</strong> GCP, Oracle Cloud Infrastructure, VMware vSphere, Hyper-V, QEMU/KVM, Libvirt</p>
+        <p class="skill-row"><strong>Networking:</strong> TCP/IP, DNS, BGP, Cisco networking, pfSense, WireGuard, Nginx, Caddy, HAProxy, Envoy, Traefik</p>
+        <p class="skill-row"><strong>Telemetry:</strong> Prometheus, Grafana, Zabbix, OpenTelemetry, Jaeger, ELK, Elasticsearch, Logstash, Kibana, Beats, Loki, Promtail</p>
+        <p class="skill-row"><strong>Data Platforms:</strong> PostgreSQL, SQLite, MySQL, MariaDB, NoSQL, Redis, Kafka, Amazon SQS</p>
+        <p class="skill-row"><strong>Security Monitoring:</strong> SIEM, IDS/IPS, Wazuh, Suricata, Snort, Zeek, OSSEC, auditd, Falco, vulnerability triage</p>
+        <p class="skill-row"><strong>Identity & Access:</strong> OIDC, Authentik, Keycloak, Azure AD, HashiCorp tooling, access management, secrets handling</p>
+        <p class="skill-row"><strong>Programming:</strong> Python, TypeScript, JavaScript, Node.js, Bun, AI-assisted engineering with Claude, Codex, MCP</p>
+        <p class="skill-row"><strong>VoIP:</strong> UCaaS, SaaS support, Asterisk, Kamailio, RTPEngine, PJSIP</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Professional Experience (7 Years)</h2>
+
+      <h3>TechPro, Inc. - Linux System Engineer</h3>
+      <div class="role-meta"><span></span><span>January 2026 - Present</span></div>
+      <ul>
+        <li>Architect, build, and manage Linux and cloud-oriented infrastructure using NixOS, GitOps workflows, containers, and automation-first operations.</li>
+        <li>Lead the team and serve as project manager for a VoIP infrastructure modernization platform for a major business vertical.</li>
+        <li>Built custom monorepo deployment tooling to manage repeatable infrastructure and service delivery across production Linux environments.</li>
+        <li>Develop real-time operations tooling with Bun, React Flow, TypeScript, and PostgreSQL for live dialplan visualization and routing control.</li>
+        <li>Administer Windows Server infrastructure, terminal servers, Linux servers, remote access, service accounts, and production application hosts.</li>
+        <li>Helped build HIPAA-compliant backup pipelines for phone system data, including sensitive-data handling, retention, recovery, and reliability considerations.</li>
+        <li>Use OpenTelemetry concepts, metrics, logs, traces, dashboards, shell diagnostics, and incident investigation to resolve issues across OS, network, application, and service layers.</li>
+      </ul>
+
+      <h3>All Point POS - IT Engineer</h3>
+      <div class="role-meta"><span></span><span>April 2024 - January 2026</span></div>
+      <ul>
+        <li>Managed customer infrastructure across Windows Server, terminal servers, Linux servers, SaaS platforms, networking, and cloud-adjacent services.</li>
+        <li>Architected and supported server, storage, backup, remote access, and identity configurations for business-critical production environments.</li>
+        <li>Administered RMM-managed fleets, endpoint services, NVR systems, firewalls, VPNs, DNS, and application hosting for distributed clients.</li>
+        <li>Troubleshot layered incidents spanning cloud services, local networks, Windows, Linux, databases, application services, and user endpoints.</li>
+        <li>Implemented repeatable configuration, documentation, access management, and operational handoff practices to improve support quality.</li>
+        <li>Coordinated vendor, ISP, software, and infrastructure escalations while maintaining clear ownership through resolution.</li>
+        <li>Applied scripting, automation, and systems thinking to reduce recurring issues and support more reliable service delivery.</li>
+      </ul>
+
+      <h3>Lightspeed Voice - Technical Support Specialist</h3>
+      <div class="role-meta"><span></span><span>October 2021 - April 2024</span></div>
+      <ul>
+        <li>Delivered technical support for UCaaS and VoIP environments, including SIP-based call flow troubleshooting and customer-facing incident resolution.</li>
+        <li>Investigated voice quality, registration, routing, endpoint, and network issues using structured troubleshooting and log analysis.</li>
+        <li>Supported platforms and technologies related to Asterisk, Kamailio, RTPEngine, PJSIP, DNS, TCP/IP, and customer network configurations.</li>
+        <li>Coordinated with engineering and carrier/vendor teams to diagnose complex service-impacting issues.</li>
+        <li>Built strong production support habits around urgency, communication, documentation, and root-cause thinking.</li>
+      </ul>
+
+      <h3>OneSupport - Technical Support Representative</h3>
+      <div class="role-meta"><span></span><span>June 2020 - October 2021</span></div>
+      <ul>
+        <li>Provided front-line technical support for users across software, connectivity, account, and device issues.</li>
+        <li>Developed a strong foundation in customer communication, ticket handling, troubleshooting discipline, and escalation workflows.</li>
+        <li>Diagnosed recurring issues, documented resolutions, and helped customers restore service efficiently.</li>
+        <li>Built early operational experience supporting production users under time-sensitive conditions.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Freelance Experience (3 Years)</h2>
+
+      <h3>Freelance Game Server Hosting</h3>
+      <div class="role-meta"><span></span><span>January 2017 - January 2020</span></div>
+      <ul>
+        <li>Hosted and administered multiplayer game servers, including server setup, configuration, uptime troubleshooting, backups, and community operations.</li>
+        <li>Wrote custom mods, scripts, and server-side tooling to improve gameplay, automate administration, and support custom community features.</li>
+        <li>Built community engagement bots and hosted chat and communication platforms for player coordination, announcements, moderation, and support.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Technical Projects</h2>
+
+      <h3>k3s Homelab Cluster</h3>
+      <ul>
+        <li>Building a lightweight Kubernetes cluster with k3s to expand hands-on experience with cluster operations, service deployment, ingress, storage, and observability.</li>
+        <li>Planning GitOps-driven application delivery, secrets handling, monitoring, and network/security controls for a small multi-node lab environment.</li>
+      </ul>
+
+      <h3>VoIP Infrastructure Modernization Platform - TechPro, Inc.</h3>
+      <ul>
+        <li>Architected, built, and manage a NixOS-based VoIP infrastructure revamp for the company's second-largest business vertical.</li>
+        <li>Built a custom monorepo GitOps deployment system for repeatable service delivery across Asterisk, Kamailio, RTPEngine, and PostgreSQL.</li>
+        <li>Developed a Bun and React Flow real-time dialplan editor that visualizes live calls, updates routes dynamically, and lets operators move active ringing calls through dialplan paths.</li>
+      </ul>
+
+      <h3>nix-cluster - GitOps Fleet Orchestrator</h3>
+      <ul>
+        <li>Designed and built nix-cluster as a NixOS fleet controller intended to replace Kubernetes-style app orchestration and traditional hypervisor workflows for small infrastructure fleets.</li>
+        <li>Implemented controller/worker GitOps updates, targeted rebuild detection, Matrix and webhook triggers, SOPS-managed secrets, and Cloudflare tunnel automation.</li>
+        <li>Built toward declarative app placement, service reliability, node enrollment, and active development of integrated hypervisor functionality.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
