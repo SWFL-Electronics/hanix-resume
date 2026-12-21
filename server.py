@@ -27,9 +27,9 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--port", type=int, default=8092)
+    parser.add_argument("--site", type=Path, default=Path(__file__).parent / "site")
     arguments = parser.parse_args()
-    site = Path(__file__).parent / "site"
-    handler = partial(ResumeHandler, directory=str(site))
+    handler = partial(ResumeHandler, directory=str(arguments.site))
     with ThreadingHTTPServer((arguments.host, arguments.port), handler) as server:
         server.serve_forever()
 

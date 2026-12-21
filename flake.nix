@@ -10,7 +10,7 @@
       package = pkgs.writeShellApplication {
         name = "resume";
         runtimeInputs = [ pkgs.python3 ];
-        text = ''exec python3 ${./server.py} "$@"'';
+        text = ''exec python3 ${./server.py} --site ${./site} "$@"'';
       };
     in {
       packages.${system}.default = package;
@@ -19,7 +19,7 @@
         schemaVersion = 1;
         appId = "hanix.resume";
         instanceId = "resume";
-        version = "0.1.0";
+        version = "0.1.1";
         systems = [ system ];
         capabilities = { web = true; sso = false; storage = false; vip = true; };
         module = self.nixosModules.default;
@@ -38,8 +38,8 @@
       checks.${system}.application = pkgs.runCommand "hanix-resume-application" {
         nativeBuildInputs = [ pkgs.python3 ];
       } ''
-        cp -r ${./site} site
-        cmp site/Jacob-Moss-Resume.html ${./site}/Jacob-Moss-Resume.html
+        test -s ${./site}/index.html
+        test -s ${./site}/Jacob-Moss-Resume.html
         python3 -m py_compile ${./server.py}
         test -x ${package}/bin/resume
         touch $out
