@@ -25,6 +25,7 @@ in {
       description = "Public resume website";
       after = [ "network-online.target" ];
       wants = [ "network-online.target" ];
+      wantedBy = lib.mkForce [ ];
       serviceConfig = {
         ExecStart = "${settings.package}/bin/resume --host 0.0.0.0 --port 8092";
         User = "resume";
